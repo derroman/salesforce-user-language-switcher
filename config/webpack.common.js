@@ -1,8 +1,6 @@
 'use strict';
 
-const SizePlugin = require('size-plugin');
 const CopyWebpackPlugin = require('copy-webpack-plugin');
-const MiniCssExtractPlugin = require('mini-css-extract-plugin');
 
 const PATHS = require('./paths');
 
@@ -23,31 +21,13 @@ const common = {
     errors: true,
     builtAt: true,
   },
-  module: {
-    rules: [
-      // Help webpack in understanding CSS files imported in .js files
-      {
-        test: /\.css$/,
-        use: [MiniCssExtractPlugin.loader, 'css-loader'],
-      },
-      // Check for images imported in .js files and
-      {
-        test: /\.(png|jpe?g|gif)$/i,
-        use: [
-          {
-            loader: 'file-loader',
-            options: {
-              outputPath: 'images',
-              name: '[name].[ext]',
-            },
-          },
-        ],
-      },
-    ],
+  // Files from `public` are shipped exactly as they are. Without these flags
+  // webpack minifies copied CSS and HTML files on its own.
+  experiments: {
+    css: false,
+    html: false,
   },
   plugins: [
-    // Print file sizes
-    new SizePlugin(),
     // Copy static assets from `public` folder to `build` folder
     new CopyWebpackPlugin({
       patterns: [
@@ -55,11 +35,10 @@ const common = {
           from: '**/*',
           context: 'public',
         },
+        // The license texts have to accompany the packaged extension
+        { from: 'LICENSE' },
+        { from: 'THIRD-PARTY-NOTICES.md' },
       ]
-    }),
-    // Extract CSS into separate files
-    new MiniCssExtractPlugin({
-      filename: '[name].css',
     }),
   ],
 };
