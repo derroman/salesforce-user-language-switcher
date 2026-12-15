@@ -39,5 +39,3 @@ Third-party components keep their own licenses, see [THIRD-PARTY-NOTICES.md](THI
 ---
 
 This project was bootstrapped with [Chrome Extension CLI](https://github.com/dutiyesh/chrome-extension-cli)
-
-Icon source: <a href="https://www.flaticon.com/free-icons/translate" title="translate icons">Translate icons created by Freepik - Flaticon</a>

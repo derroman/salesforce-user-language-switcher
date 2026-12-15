@@ -128,9 +128,3 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
-
-## Extension icon
-
-- Files: `public/icons/`
-- Source: [Translate icons created by Freepik - Flaticon](https://www.flaticon.com/free-icons/translate)
-- License: Flaticon terms of use. The icon is not covered by the GNU General Public License.

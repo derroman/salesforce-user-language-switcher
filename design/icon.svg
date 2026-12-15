@@ -1,0 +1,28 @@
+<!--
+  icon.svg
+  Source drawing for the extension icon: a filled speech bubble with a cut-out
+  letter A in front of the outline of a second bubble, one language replacing another.
+  The PNG files under public/icons are rendered from this file; regenerate them
+  when it changes.
+  icon_128.png is rendered with the view box "-12 -12 152 152", which adds the
+  transparent margin recommended for the Chrome Web Store.
+  Author: Roman Hentschke <roman@anthelion-impact.com>
+  Created: 2026-12-15
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="8" y1="8" x2="120" y2="120">
+      <stop offset="0" stop-color="#C724F2"/>
+      <stop offset="1" stop-color="#00C2E0"/>
+    </linearGradient>
+    <mask id="letter">
+      <rect width="128" height="128" fill="#fff"/>
+      <path d="M59 89L78 45L97 89M66.5 74H89.5" fill="none" stroke="#000" stroke-width="11"
+            stroke-linecap="round" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <path d="M14 66V26a12 12 0 0 1 12-12h50" fill="none" stroke="url(#g)" stroke-width="12"
+        stroke-linecap="round"/>
+  <path d="M50 32h56a16 16 0 0 1 16 16v38a16 16 0 0 1-16 16H76L57.5 119.5a4 4 0 0 1-6.5-3V102h-1a16 16 0 0 1-16-16V48a16 16 0 0 1 16-16z"
+        fill="url(#g)" mask="url(#letter)"/>
+</svg>
