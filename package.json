@@ -1,6 +1,6 @@
 {
   "name": "salesforce-user-language-switcher",
-  "version": "1.0.2.0",
+  "version": "1.0.3.0",
   "description": "Salesforce User Language Switcher",
   "private": true,
   "license": "GPL-3.0-only",
