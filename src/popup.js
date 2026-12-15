@@ -3,6 +3,9 @@
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
 // https://developers.google.com/open-source/licenses/bsd
+//
+// The BSD license text mentioned above is included in THIRD-PARTY-NOTICES.md.
+// Modifications Copyright (C) Anthelion Impact GmbH, licensed under GPL-3.0-only.
 
 const activeTabQuery = {active: true, currentWindow: true};
 let currentUrl;
